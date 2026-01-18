@@ -1,16 +1,29 @@
 ## Hi there 👋
 
-<!--
-**jihaanislaw/jihaanislaw** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey there! 👋
 
-Here are some ideas to get you started:
+I'm Jihaan, a computer science student and web developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I love building clean, modern, and user-friendly applications.
+
+My main focus is front-end development, but I also work with full-stack projects.
+
+### Tech Stack
+- HTML, CSS, JavaScript
+- React
+- Tailwind CSS
+- C#, VB.NET
+- SQL Server
+
+### What I Do
+- Web Development
+- UI/UX Design
+- Desktop Applications (C# / VB.NET)
+
+### Fun Facts
+- I study computer science
+- I enjoy learning new technologies
+- I like building real-world systems
+
+
+
